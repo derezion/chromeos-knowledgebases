@@ -1,2 +1,2 @@
 # chromeos-knowledgebases
-Derezion's chromeOS knowledgebases (system journal and logs)
+Derezion's chromeOS knowledgebases (system journals and logs)
